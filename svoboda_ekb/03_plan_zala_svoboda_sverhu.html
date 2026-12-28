@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>План зала Свобода Концерт Холл (Вид сверху + Коммутация)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1920px;
+    height: 1280px;
+    background: #F8FAFC;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: #0F172A;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 34px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #E2E8F0;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+  }
+  .header h1 { font-size: 30px; font-weight: 900; }
+  .header p { font-size: 15px; color: #475569; margin-top: 3px; font-weight: 600; }
+  .venue-pill {
+    background: #0F172A; color: #F8FAFC; padding: 10px 18px;
+    border-radius: 12px; font-size: 14px; font-weight: 800; text-align: right;
+    border: 2px solid #334155;
+  }
+  .canvas-card {
+    flex: 1;
+    background: #FFFFFF;
+    border: 2px solid #CBD5E1;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(15,23,42,0.06);
+    overflow: hidden;
+  }
+  .footer {
+    margin-top: 14px;
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1.2fr;
+    gap: 14px;
+  }
+  .fbox {
+    background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 14px; padding: 12px 16px;
+  }
+  .ftitle { font-size: 13px; font-weight: 800; color: #475569; text-transform: uppercase; margin-bottom: 6px; }
+  .ftext { font-size: 14px; font-weight: 600; color: #1E293B; line-height: 1.35; }
+  .pcon-b { width: 15px; height: 15px; border-radius: 50%; background: #2563EB; border: 2.5px solid #BFDBFE; display: inline-block; vertical-align: middle; }
+  .pcon-g { width: 15px; height: 15px; border-radius: 50%; background: #94A3B8; border: 2.5px solid #E2E8F0; display: inline-block; vertical-align: middle; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>СВОБОДА КОНЦЕРТ ХОЛЛ (ЕКБ) — ОБЩИЙ ПЛАН ЗАЛА И КОММУТАЦИИ (ВИД СВЕРХУ)</h1>
+    <p>Адаптация под зал «Свобода» (ул. Черкасская, 12 • 540 м² • потолок 9 м • VIP-балконы по бокам • бар в конце зала)</p>
+  </div>
+  <div class="venue-pill">
+    СВОБОДА КОНЦЕРТ ХОЛЛ<br>
+    <span style="color:#94A3B8; font-weight:600;">Подиум DJ: 20 см (4× 2×1 м) • Стол и Бочки: 1 м</span>
+  </div>
+</div>
+
+<div class="canvas-card">
+  <svg width="1852" height="995" viewBox="0 0 1852 995" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F1F5F9" stroke-width="1.5"/>
+      </pattern>
+      <marker id="arr-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+      </marker>
+      <marker id="arr-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#9333EA"/>
+      </marker>
+      <marker id="arr-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+      </marker>
+      <filter id="sh" x="-10%" y="-10%" width="125%" height="125%">
+        <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.12"/>
+      </filter>
+    </defs>
+
+    <rect width="1852" height="995" fill="url(#grid)"/>
+
+    <!-- LEFT & RIGHT VIP BALCONIES (characteristic of Svoboda Concert Hall) -->
+    <rect x="18" y="390" width="110" height="560" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="73" y="670" text-anchor="middle" font-size="16" font-weight="900" fill="#475569" letter-spacing="3" transform="rotate(-90 73 670)">VIP-БАЛКОН (ЛЕВЫЙ)</text>
+
+    <rect x="1724" y="390" width="110" height="560" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3" stroke-dasharray="10 6"/>
+    <text x="1779" y="670" text-anchor="middle" font-size="16" font-weight="900" fill="#475569" letter-spacing="3" transform="rotate(90 1779 670)">VIP-БАЛКОН (ПРАВЫЙ)</text>
+
+    <!-- STAGE (СЦЕНА СВОБОДА) -->
+    <path d="M 220 30 L 220 415 L 1632 415 L 1632 30" fill="#F1F5F9" stroke="#334155" stroke-width="6" stroke-linejoin="round"/>
+    <!-- LED Screen at back of Svoboda stage -->
+    <rect x="520" y="36" width="812" height="32" rx="6" fill="#0F172A"/>
+    <text x="926" y="58" text-anchor="middle" font-size="16" font-weight="900" fill="#38BDF8" letter-spacing="6">LED-ЭКРАН «СВОБОДА»</text>
+    <text x="926" y="114" text-anchor="middle" font-size="38" font-weight="900" fill="#CBD5E1" letter-spacing="14">С Ц Е Н А</text>
+    <line x1="220" y1="415" x2="1632" y2="415" stroke="#0F172A" stroke-width="7"/>
+
+    <!-- CONFETTI CONVERGENCE ZONE OVER DANCEFLOOR (faint red triangles) -->
+    <path d="M 355 375 L 926 935" fill="none" stroke="#FCA5A5" stroke-width="3" stroke-dasharray="10 8"/>
+    <path d="M 1495 375 L 926 935" fill="none" stroke="#FCA5A5" stroke-width="3" stroke-dasharray="10 8"/>
+    <circle cx="926" cy="935" r="24" fill="#FEF2F2" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <text x="926" y="978" text-anchor="middle" font-size="14" font-weight="900" fill="#B91C1C">★ ТАНЦПОЛ: ЗОНА СХОЖДЕНИЯ КОНФЕТТИ (В КОНЦЕ ЗАЛА — БАР)</text>
+
+    <!-- FENCE / BARRIER (ТРАПЕЦИЯ) -->
+    <path d="M 150 605 L 430 605 L 620 885 L 1232 885 L 1422 605 L 1702 605"
+          fill="none" stroke="#1E293B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 150 605 L 430 605 L 620 885 L 1232 885 L 1422 605 L 1702 605"
+          fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="16 10"/>
+    <rect x="175" y="588" width="150" height="32" rx="8" fill="#1E293B"/>
+    <text x="250" y="609" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">ЗАБОР / БАРЬЕР</text>
+    <rect x="1527" y="588" width="150" height="32" rx="8" fill="#1E293B"/>
+    <text x="1602" y="609" text-anchor="middle" font-size="14" font-weight="800" fill="#FFFFFF">ЗАБОР / БАРЬЕР</text>
+
+    <!-- 4 PODIUMS (2x2 = 4x 2x1m, height 20cm) UNDER DJ ZONE -->
+    <g filter="url(#sh)">
+      <rect x="686" y="690" width="480" height="175" rx="12" fill="#E2E8F0" stroke="#475569" stroke-width="3.5"/>
+      <!-- 2x2 grid lines showing the 4 podiums 2x1m -->
+      <line x1="926" y1="690" x2="926" y2="865" stroke="#64748B" stroke-width="2" stroke-dasharray="8 5"/>
+      <line x1="686" y1="777" x2="1166" y2="777" stroke="#64748B" stroke-width="2" stroke-dasharray="8 5"/>
+      <text x="806" y="714" text-anchor="middle" font-size="12" font-weight="800" fill="#475569">Подиум 1 (2×1м, 20см)</text>
+      <text x="1046" y="714" text-anchor="middle" font-size="12" font-weight="800" fill="#475569">Подиум 2 (2×1м, 20см)</text>
+      <text x="806" y="854" text-anchor="middle" font-size="12" font-weight="800" fill="#475569">Подиум 3 (место DJ)</text>
+      <text x="1046" y="854" text-anchor="middle" font-size="12" font-weight="800" fill="#475569">Подиум 4 (место DJ)</text>
+    </g>
+
+    <!-- DJ DESK (2x1m, legs 1m) ON TOP OF PODIUM -->
+    <g filter="url(#sh)">
+      <rect x="736" y="726" width="380" height="106" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="4"/>
+      <text x="845" y="772" text-anchor="middle" font-size="20" font-weight="900" fill="#FFFFFF">DJ СТОЛ (2×1 м)</text>
+      <text x="845" y="796" text-anchor="middle" font-size="13" font-weight="700" fill="#94A3B8">ножки 1 м • на подиуме 20 см</text>
+    </g>
+
+    <!-- 2 Lime Buttons on DJ Desk -->
+    <g filter="url(#sh)">
+      <rect x="965" y="746" width="64" height="58" rx="8" fill="#A3E635" stroke="#9333EA" stroke-width="3.5"/>
+      <circle cx="997" cy="775" r="16" fill="#7E22CE" stroke="#ECFCCB" stroke-width="2.5"/>
+      <text x="997" y="780" text-anchor="middle" font-size="12" font-weight="900" fill="#FFFFFF">КРИО</text>
+
+      <rect x="1044" y="746" width="64" height="58" rx="8" fill="#A3E635" stroke="#DC2626" stroke-width="3.5"/>
+      <circle cx="1076" cy="775" r="16" fill="#B91C1C" stroke="#ECFCCB" stroke-width="2.5"/>
+      <text x="1076" y="780" text-anchor="middle" font-size="11" font-weight="900" fill="#FFFFFF">КОНФ</text>
+    </g>
+
+    <!-- ==================== CABLES ==================== -->
+    <!-- 1. CONFETTI CABLE (RED) -->
+    <g>
+      <rect x="1295" y="882" width="295" height="42" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+      <text x="1442" y="908" text-anchor="middle" font-size="14" font-weight="800" fill="#991B1B">🔌 РОЗЕТКА 220В (Кнопка Конфетти)</text>
+      <path d="M 1295 903 L 1076 903 L 1076 808" fill="none" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M 1295 903 L 1076 903 L 1076 808" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arr-r)"/>
+
+      <path d="M 1076 742 L 1076 676 L 1600 676 L 1600 326 L 1568 326" fill="none" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M 1076 742 L 1076 676 L 1600 676 L 1600 326 L 1568 326" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arr-r)"/>
+      <rect x="1395" y="658" width="285" height="32" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+      <text x="1537" y="679" text-anchor="middle" font-size="13" font-weight="800" fill="#B91C1C">Кнопка Конф. (Серый) → Ф2 (Синий)</text>
+
+      <path d="M 1468 326 L 1433 326 L 1433 195 L 415 195 L 415 326 L 380 326" fill="none" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M 1468 326 L 1433 326 L 1433 195 L 415 195 L 415 326 L 380 326" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arr-r)"/>
+      <rect x="668" y="177" width="516" height="34" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="2"/>
+      <text x="926" y="199" text-anchor="middle" font-size="14" font-weight="800" fill="#B91C1C">◀ ЛИНИЯ КОНФЕТТИ СПРАВА НАЛЕВО: Ф2 (Серый) → Ф1 (Синий)</text>
+    </g>
+
+    <!-- 2. CRYO CABLE (PURPLE) -->
+    <g>
+      <rect x="270" y="882" width="275" height="42" rx="10" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.5"/>
+      <text x="407" y="908" text-anchor="middle" font-size="14" font-weight="800" fill="#6B21A8">🔌 РОЗЕТКА 220В (Кнопка Крио)</text>
+      <path d="M 545 903 L 997 903 L 997 808" fill="none" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M 545 903 L 997 903 L 997 808" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arr-p)"/>
+
+      <path d="M 997 742 L 997 642 L 1365 642 L 1365 326 L 1326 326" fill="none" stroke="#1E293B" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M 997 742 L 997 642 L 1365 642 L 1365 326 L 1326 326" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+      <rect x="1060" y="624" width="278" height="32" rx="8" fill="#FAF5FF" stroke="#9333EA" stroke-width="2"/>
+      <text x="1199" y="645" text-anchor="middle" font-size="13" font-weight="800" fill="#7E22CE">Кнопка Крио (Серый) → К4 (Синий)</text>
+
+      <path d="M 1226 326 L 1110 326" fill="none" stroke="#1E293B" stroke-width="6"/>
+      <path d="M 1226 326 L 1110 326" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arr-p)"/>
+      <path d="M 1010 326 L 894 326" fill="none" stroke="#1E293B" stroke-width="6"/>
+      <path d="M 1010 326 L 894 326" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arr-p)"/>
+      <path d="M 794 326 L 678 326" fill="none" stroke="#1E293B" stroke-width="6"/>
+      <path d="M 794 326 L 678 326" fill="none" stroke="#A855F7" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#arr-p)"/>
+      <rect x="736" y="246" width="380" height="28" rx="7" fill="#FAF5FF" stroke="#D8B4FE" stroke-width="1.5"/>
+      <text x="926" y="265" text-anchor="middle" font-size="13" font-weight="800" fill="#7E22CE">◀ ЦЕПЬ КРИО (УГОЛ 45° В ЗАЛ): К4 → К3 → К2 → К1</text>
+    </g>
+
+    <!-- 3. SPARKULAR CABLE (BLUE) -->
+    <g>
+      <rect x="155" y="490" width="150" height="44" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+      <text x="230" y="510" text-anchor="middle" font-size="13" font-weight="800" fill="#1E40AF">🔌 РОЗЕТКА 220В</text>
+      <text x="230" y="526" text-anchor="middle" font-size="11" font-weight="700" fill="#2563EB">(Спаркуляры)</text>
+      <path d="M 305 512 L 560 512" fill="none" stroke="#1E293B" stroke-width="6"/>
+      <path d="M 305 512 L 560 512" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arr-b)"/>
+      <path d="M 670 512 L 1170 512" fill="none" stroke="#1E293B" stroke-width="6"/>
+      <path d="M 670 512 L 1170 512" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-dasharray="10 6" marker-end="url(#arr-b)"/>
+      <rect x="716" y="534" width="420" height="30" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+      <text x="926" y="554" text-anchor="middle" font-size="14" font-weight="800" fill="#1D4ED8">СПАРКУЛЯРЫ НА БОЧКАХ 1м: С1 (Серый) → С2 (Синий) ▶</text>
+    </g>
+
+    <!-- ==================== DEVICES ==================== -->
+    <!-- F1 -->
+    <g filter="url(#sh)">
+      <rect x="285" y="286" width="90" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+      <text x="330" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#991B1B">Ф1</text>
+      <text x="330" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#B91C1C">внутрь ↘</text>
+    </g>
+    <circle cx="375" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+
+    <!-- F2 -->
+    <g filter="url(#sh)">
+      <rect x="1473" y="286" width="90" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+      <text x="1518" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#991B1B">Ф2</text>
+      <text x="1518" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#B91C1C">↙ внутрь</text>
+    </g>
+    <circle cx="1563" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <circle cx="1473" cy="326" r="10" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+
+    <!-- K1–K4 -->
+    <g filter="url(#sh)">
+      <rect x="578" y="286" width="95" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+      <text x="625" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#6B21A8">К1</text>
+      <text x="625" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#7E22CE">45° в зал ▼</text>
+
+      <rect x="794" y="286" width="95" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+      <text x="841" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#6B21A8">К2</text>
+      <text x="841" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#7E22CE">45° в зал ▼</text>
+
+      <rect x="1010" y="286" width="95" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+      <text x="1057" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#6B21A8">К3</text>
+      <text x="1057" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#7E22CE">45° в зал ▼</text>
+
+      <rect x="1226" y="286" width="95" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+      <text x="1273" y="324" text-anchor="middle" font-size="28" font-weight="900" fill="#6B21A8">К4</text>
+      <text x="1273" y="348" text-anchor="middle" font-size="12" font-weight="800" fill="#7E22CE">45° в зал ▼</text>
+    </g>
+    <circle cx="673" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <circle cx="794" cy="326" r="10" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <circle cx="889" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <circle cx="1010" cy="326" r="10" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <circle cx="1105" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <circle cx="1226" cy="326" r="10" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <circle cx="1321" cy="326" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+
+    <!-- S1 & S2 on 1m Barrels (circular barrel base under square sparkular!) -->
+    <circle cx="617" cy="512" r="56" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+    <rect x="572" y="472" width="90" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="4"/>
+    <text x="617" y="510" text-anchor="middle" font-size="26" font-weight="900" fill="#1E3A8A">С1</text>
+    <text x="617" y="534" text-anchor="middle" font-size="11" font-weight="800" fill="#1D4ED8">на бочке 1м</text>
+    <circle cx="572" cy="512" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <circle cx="662" cy="512" r="10" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+
+    <circle cx="1227" cy="512" r="56" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+    <rect x="1182" y="472" width="90" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="4"/>
+    <text x="1227" y="510" text-anchor="middle" font-size="26" font-weight="900" fill="#1E3A8A">С2</text>
+    <text x="1227" y="534" text-anchor="middle" font-size="11" font-weight="800" fill="#1D4ED8">на бочке 1м</text>
+    <circle cx="1182" cy="512" r="10" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+
+    <!-- DJ Button connectors -->
+    <circle cx="997" cy="804" r="8" fill="#2563EB" stroke="#fff" stroke-width="2.5"/>
+    <circle cx="997" cy="746" r="8" fill="#94A3B8" stroke="#fff" stroke-width="2.5"/>
+    <circle cx="1076" cy="804" r="8" fill="#2563EB" stroke="#fff" stroke-width="2.5"/>
+    <circle cx="1076" cy="746" r="8" fill="#94A3B8" stroke="#fff" stroke-width="2.5"/>
+  </svg>
+</div>
+
+<div class="footer">
+  <div class="fbox">
+    <div class="ftitle">Разъёмы PowerCON</div>
+    <div class="ftext"><span class="pcon-b"></span> <strong>СИНИЙ</strong> = ВХОД (IN) &nbsp;|&nbsp; <span class="pcon-g"></span> <strong>СЕРЫЙ</strong> = ВЫХОД (OUT)<br>Всегда соединяй <strong>СЕРЫЙ → в СИНИЙ</strong> следующего прибора.</div>
+  </div>
+  <div class="fbox">
+    <div class="ftitle">Конструктив под «Свободу»</div>
+    <div class="ftext">• <strong>Подиум DJ:</strong> 4 модуля 2×1 м, высота <strong>20 см</strong><br>• <strong>DJ-стол:</strong> 2×1 м, ножки <strong>1 м</strong> &nbsp;|&nbsp; <strong>Бочки:</strong> <strong>1 м</strong></div>
+  </div>
+  <div class="fbox" style="background:#FFFBEB; border-color:#F59E0B;">
+    <div class="ftitle" style="color:#B45309;">Углы направления спецэффектов</div>
+    <div class="ftext" style="color:#78350F;">• <strong>Крио К1–К4:</strong> наклон <strong>45° вперёд в зал</strong><br>• <strong>Конфетти Ф1, Ф2:</strong> внутрь, чтобы выстрел сходился над танцполом</div>
+  </div>
+</div>
+
+</body>
+</html>
