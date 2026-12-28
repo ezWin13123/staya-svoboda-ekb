@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>6 баллонов CO2 + 4 крио-пушки: 3 варианта подключения</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1920px;
+    height: 1280px;
+    background: #F8FAFC;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: #0F172A;
+    padding: 26px 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow: hidden;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #E2E8F0;
+    padding-bottom: 14px;
+  }
+  .header h1 { font-size: 31px; font-weight: 900; letter-spacing: -0.4px; }
+  .header p { font-size: 16px; color: #475569; margin-top: 4px; font-weight: 600; }
+  .pill-row { display: flex; gap: 10px; }
+  .pill {
+    padding: 9px 15px; border-radius: 10px; font-size: 14px; font-weight: 800;
+    border: 2px solid;
+  }
+  .pill-p { background: #FAF5FF; color: #6B21A8; border-color: #C084FC; }
+  .pill-g { background: #F0FDF4; color: #166534; border-color: #86EFAC; }
+  .pill-a { background: #FFFBEB; color: #92400E; border-color: #FCD34D; }
+
+  .grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+  }
+  .card {
+    background: #FFFFFF;
+    border: 3px solid #CBD5E1;
+    border-radius: 18px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 16px rgba(15,23,42,0.06);
+  }
+  .card-best { border-color: #22C55E; background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 12%); }
+  .card-mid { border-color: #3B82F6; background: linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 12%); }
+  .card-alt { border-color: #F59E0B; background: linear-gradient(180deg, #FFFBEB 0%, #FFFFFF 12%); }
+
+  .card-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    align-self: flex-start;
+  }
+  .b-best { background: #16A34A; color: #FFFFFF; }
+  .b-mid { background: #2563EB; color: #FFFFFF; }
+  .b-alt { background: #D97706; color: #FFFFFF; }
+
+  .card h2 { font-size: 22px; font-weight: 900; color: #0F172A; line-height: 1.2; }
+  .card .sub { font-size: 14px; color: #475569; margin-top: 4px; font-weight: 600; margin-bottom: 10px; }
+
+  .diagram-box {
+    background: #F8FAFC;
+    border: 2px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 6px;
+    margin-bottom: 12px;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .stat {
+    background: #F1F5F9;
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .stat span { display: block; color: #64748B; font-weight: 700; font-size: 11px; text-transform: uppercase; }
+  .stat strong { color: #0F172A; font-size: 14px; font-weight: 900; }
+
+  .pros-cons {
+    font-size: 13.5px;
+    line-height: 1.42;
+    color: #1E293B;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+  }
+  .pro { color: #166534; font-weight: 600; }
+  .con { color: #9A3412; font-weight: 600; }
+
+  .footer {
+    background: #0F172A;
+    color: #F8FAFC;
+    border-radius: 14px;
+    padding: 14px 24px;
+    display: grid;
+    grid-template-columns: 1.2fr 1.1fr 1.1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .f-item strong { display: block; font-size: 14px; color: #FDE047; margin-bottom: 2px; }
+  .f-item span { font-size: 13px; color: #CBD5E1; line-height: 1.3; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>6 БАЛЛОНОВ CO₂ + 4 КРИО-ПУШКИ (К1–К4): 3 ВАРИАНТА ПОДКЛЮЧЕНИЯ</h1>
+    <p>По газу пушки подключаются ПАРАЛЛЕЛЬНО (напрямую или через тройники) • По электрике PowerCON — всегда последовательно от кнопки DJ</p>
+  </div>
+  <div class="pill-row">
+    <div class="pill pill-p">4 Крио (~0,5 кг/с каждая)</div>
+    <div class="pill pill-g">6 баллонов 40 л (~150 кг CO₂)</div>
+    <div class="pill pill-a">СТРОГО с сифонной трубкой!</div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <!-- ==================== OPTION 1: 4 ACTIVE + 2 SPARE ==================== -->
+  <div class="card card-mid">
+    <div class="card-badge b-mid">Вариант 1 — 1 замена за шоу</div>
+    <h2>«1 баллон = 1 пушка»<br>(4 в работе + 2 в резерве)</h2>
+    <div class="sub">Максимальная мощность без тройников и просадки давления</div>
+
+    <div class="diagram-box">
+      <svg width="560" height="515" viewBox="0 0 560 515" xmlns="http://www.w3.org/2000/svg">
+        <!-- Stage bar -->
+        <rect x="20" y="16" width="520" height="122" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+        <text x="280" y="38" text-anchor="middle" font-size="13" font-weight="900" fill="#64748B" letter-spacing="3">СЦЕНА (ЛИНИЯ КРИО)</text>
+
+        <!-- Cryo K1..K4 -->
+        <rect x="42" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="90" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К1</text>
+        <text x="90" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">45° в зал</text>
+
+        <rect x="168" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="216" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К2</text>
+        <text x="216" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">45° в зал</text>
+
+        <rect x="296" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="344" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К3</text>
+        <text x="344" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">45° в зал</text>
+
+        <rect x="422" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="470" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К4</text>
+        <text x="470" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">45° в зал</text>
+
+        <!-- Direct CO2 hoses (1 per gun) -->
+        <line x1="90" y1="118" x2="90" y2="232" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round"/>
+        <line x1="216" y1="118" x2="216" y2="232" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round"/>
+        <line x1="344" y1="118" x2="344" y2="232" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round"/>
+        <line x1="470" y1="118" x2="470" y2="232" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round"/>
+
+        <!-- Hose badge -->
+        <rect x="105" y="162" width="350" height="28" rx="7" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+        <text x="280" y="181" text-anchor="middle" font-size="12" font-weight="800" fill="#0369A1">4 отдельных шланга напрямую (без тройников)</text>
+
+        <!-- 4 Active Cylinders B1..B4 -->
+        <g>
+          <rect x="62" y="232" width="56" height="106" rx="14" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+          <rect x="78" y="218" width="24" height="16" rx="4" fill="#475569"/>
+          <text x="90" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б1</text>
+          <text x="90" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">CO₂ 40л</text>
+          <text x="90" y="322" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">сифон</text>
+        </g>
+        <g>
+          <rect x="188" y="232" width="56" height="106" rx="14" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+          <rect x="204" y="218" width="24" height="16" rx="4" fill="#475569"/>
+          <text x="216" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б2</text>
+          <text x="216" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">CO₂ 40л</text>
+          <text x="216" y="322" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">сифон</text>
+        </g>
+        <g>
+          <rect x="316" y="232" width="56" height="106" rx="14" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+          <rect x="332" y="218" width="24" height="16" rx="4" fill="#475569"/>
+          <text x="344" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б3</text>
+          <text x="344" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">CO₂ 40л</text>
+          <text x="344" y="322" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">сифон</text>
+        </g>
+        <g>
+          <rect x="442" y="232" width="56" height="106" rx="14" fill="#16A34A" stroke="#14532D" stroke-width="3"/>
+          <rect x="458" y="218" width="24" height="16" rx="4" fill="#475569"/>
+          <text x="470" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б4</text>
+          <text x="470" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">CO₂ 40л</text>
+          <text x="470" y="322" text-anchor="middle" font-size="10" font-weight="800" fill="#DCFCE7">сифон</text>
+        </g>
+
+        <!-- Reserve Zone: B5 & B6 -->
+        <rect x="34" y="366" width="492" height="132" rx="14" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" stroke-dasharray="8 5"/>
+        <text x="280" y="390" text-anchor="middle" font-size="13" font-weight="900" fill="#475569">ГОРЯЧИЙ РЕЗЕРВ (НА ЗАМЕНУ)</text>
+
+        <rect x="176" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="204" y="446" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б5</text>
+        <text x="204" y="466" text-anchor="middle" font-size="10" font-weight="700" fill="#F1F5F9">запас</text>
+
+        <rect x="328" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="356" y="446" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б6</text>
+        <text x="356" y="466" text-anchor="middle" font-size="10" font-weight="700" fill="#F1F5F9">запас</text>
+
+        <text x="280" y="448" text-anchor="middle" font-size="22" font-weight="900" fill="#64748B">+</text>
+      </svg>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>Время работы (4 сразу)</span><strong>~48–50 сек залпа</strong></div>
+      <div class="stat"><span>Сила струи</span><strong>100% максимум</strong></div>
+      <div class="stat"><span>Тройники / коллекторы</span><strong>Не нужны (0 шт.)</strong></div>
+      <div class="stat"><span>Обмерзание</span><strong>Минимальное</strong></div>
+    </div>
+
+    <div class="pros-cons">
+      <div class="pro">✔ Самая мощная и плотная струя на всех 4 пушках</div>
+      <div class="pro">✔ Проще всего собирать — нечему травить в стыках</div>
+      <div class="pro">✔ 2 баллона в запасе (Б5, Б6) под замену</div>
+      <div class="con">✖ Нужно 4 отдельных шланга CO₂</div>
+      <div class="con">✖ Все 4 баллона кончатся примерно одновременно (~50 сек)</div>
+    </div>
+  </div>
+
+  <!-- ==================== OPTION 2: ALL 6 IN PARALLEL (3 LEFT + 3 RIGHT) — BEST ==================== -->
+  <div class="card card-best">
+    <div class="card-badge b-best">★ Лучший выбор — 0 переключений!</div>
+    <h2>«3 + 3 в параллель»<br>(все 6 сразу через рампы)</h2>
+    <div class="sub">Максимальный запас газа — не надо менять баллоны посреди концерта</div>
+
+    <div class="diagram-box">
+      <svg width="560" height="515" viewBox="0 0 560 515" xmlns="http://www.w3.org/2000/svg">
+        <!-- Stage bar -->
+        <rect x="20" y="16" width="520" height="122" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+        <text x="280" y="38" text-anchor="middle" font-size="13" font-weight="900" fill="#64748B" letter-spacing="3">СЦЕНА (2 ЗОНЫ: ЛЕВАЯ И ПРАВАЯ)</text>
+
+        <!-- Cryo K1..K4 -->
+        <rect x="42" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="90" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К1</text>
+        <text x="90" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">левая</text>
+
+        <rect x="168" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="216" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К2</text>
+        <text x="216" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">центр-Л</text>
+
+        <rect x="296" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="344" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К3</text>
+        <text x="344" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">центр-П</text>
+
+        <rect x="422" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="470" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К4</text>
+        <text x="470" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">правая</text>
+
+        <!-- Divider between left and right zone -->
+        <line x1="280" y1="145" x2="280" y2="495" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="7 5"/>
+
+        <!-- LEFT MANIFOLD (3 in -> 2 out) -->
+        <path d="M 90 118 L 90 175 L 153 175 L 153 200" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 216 118 L 216 175 L 153 175" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="52" y="198" width="202" height="44" rx="10" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2.5"/>
+        <text x="153" y="217" text-anchor="middle" font-size="12" font-weight="900" fill="#FFFFFF">КОЛЛЕКТОР ЛЕВЫЙ</text>
+        <text x="153" y="233" text-anchor="middle" font-size="11" font-weight="700" fill="#BFDBFE">3 входа → 2 выхода</text>
+
+        <!-- Left manifold down to B1, B2, B3 -->
+        <path d="M 74 242 L 74 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+        <path d="M 153 242 L 153 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+        <path d="M 232 242 L 232 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+
+        <!-- B1, B2, B3 -->
+        <rect x="46" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="74" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б1</text>
+        <text x="74" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <rect x="125" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="153" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б2</text>
+        <text x="153" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <rect x="204" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="232" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б3</text>
+        <text x="232" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <!-- RIGHT MANIFOLD (3 in -> 2 out) -->
+        <path d="M 344 118 L 344 175 L 407 175 L 407 200" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 470 118 L 470 175 L 407 175" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="306" y="198" width="202" height="44" rx="10" fill="#1D4ED8" stroke="#1E3A8A" stroke-width="2.5"/>
+        <text x="407" y="217" text-anchor="middle" font-size="12" font-weight="900" fill="#FFFFFF">КОЛЛЕКТОР ПРАВЫЙ</text>
+        <text x="407" y="233" text-anchor="middle" font-size="11" font-weight="700" fill="#BFDBFE">3 входа → 2 выхода</text>
+
+        <!-- Right manifold down to B4, B5, B6 -->
+        <path d="M 328 242 L 328 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+        <path d="M 407 242 L 407 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+        <path d="M 486 242 L 486 300" fill="none" stroke="#0EA5E9" stroke-width="5"/>
+
+        <!-- B4, B5, B6 -->
+        <rect x="300" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="328" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б4</text>
+        <text x="328" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <rect x="379" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="407" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б5</text>
+        <text x="407" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <rect x="458" y="302" width="56" height="106" rx="14" fill="#2563EB" stroke="#1E3A8A" stroke-width="3"/>
+        <text x="486" y="352" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б6</text>
+        <text x="486" y="372" text-anchor="middle" font-size="10" font-weight="700" fill="#DBEAFE">40л</text>
+
+        <!-- Bottom note inside diagram -->
+        <rect x="46" y="432" width="468" height="58" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+        <text x="280" y="457" text-anchor="middle" font-size="13" font-weight="900" fill="#1E40AF">Все 6 баллонов открыты одновременно!</text>
+        <text x="280" y="476" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">Расход делится поровну: по 0,33 кг/с с каждого баллона</text>
+      </svg>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>Время работы (4 сразу)</span><strong>~70–75 сек залпа!</strong></div>
+      <div class="stat"><span>Сила струи</span><strong>95–100% (стабильно)</strong></div>
+      <div class="stat"><span>Замена посреди шоу</span><strong>Не требуется</strong></div>
+      <div class="stat"><span>Обмерзание</span><strong>Очень слабое</strong></div>
+    </div>
+
+    <div class="pros-cons">
+      <div class="pro">✔ Максимальное время без беготни и замен баллонов</div>
+      <div class="pro">✔ Почти не обмерзают вентили — нагрузка на 6 баллонов</div>
+      <div class="pro">✔ Идеально для длинного рейва/концерта с частыми залпами</div>
+      <div class="con">✖ Нужны 2 коллектора/рампы ВД (и желательно краны/обратные клапаны)</div>
+      <div class="con">✖ Больше соединений, которые нужно проверить на утечки</div>
+    </div>
+  </div>
+
+  <!-- ==================== OPTION 3: 2 ACTIVE + 4 SPARE ==================== -->
+  <div class="card card-alt">
+    <div class="card-badge b-alt">Вариант 3 — Компактный</div>
+    <h2>«2 в работе + 4 в запасе»<br>(2 полные смены комплектом)</h2>
+    <div class="sub">Если нужно минимум баллонов у сцены и менять парами</div>
+
+    <div class="diagram-box">
+      <svg width="560" height="515" viewBox="0 0 560 515" xmlns="http://www.w3.org/2000/svg">
+        <!-- Stage bar -->
+        <rect x="20" y="16" width="520" height="122" rx="12" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+        <text x="280" y="38" text-anchor="middle" font-size="13" font-weight="900" fill="#64748B" letter-spacing="3">СЦЕНА (ЛИНИЯ КРИО)</text>
+
+        <!-- Cryo K1..K4 -->
+        <rect x="42" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="90" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К1</text>
+        <text x="90" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">левая</text>
+
+        <rect x="168" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="216" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К2</text>
+        <text x="216" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">центр-Л</text>
+
+        <rect x="296" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="344" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К3</text>
+        <text x="344" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">центр-П</text>
+
+        <rect x="422" y="52" width="96" height="66" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="3.5"/>
+        <text x="470" y="86" text-anchor="middle" font-size="22" font-weight="900" fill="#6B21A8">К4</text>
+        <text x="470" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7E22CE">правая</text>
+
+        <!-- T-Splitters -->
+        <path d="M 90 118 L 90 176 L 153 176 L 153 230" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 216 118 L 216 176 L 153 176" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="153" cy="176" r="17" fill="#D97706" stroke="#78350F" stroke-width="2.5"/>
+        <text x="153" y="181" text-anchor="middle" font-size="13" font-weight="900" fill="#FFFFFF">Т1</text>
+
+        <path d="M 344 118 L 344 176 L 407 176 L 407 230" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 470 118 L 470 176 L 407 176" fill="none" stroke="#0EA5E9" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="407" cy="176" r="17" fill="#D97706" stroke="#78350F" stroke-width="2.5"/>
+        <text x="407" y="181" text-anchor="middle" font-size="13" font-weight="900" fill="#FFFFFF">Т2</text>
+
+        <!-- 2 Active Cylinders -->
+        <rect x="123" y="232" width="60" height="106" rx="14" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+        <rect x="141" y="218" width="24" height="16" rx="4" fill="#475569"/>
+        <text x="153" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б1</text>
+        <text x="153" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#FEF3C7">в работе</text>
+
+        <rect x="377" y="232" width="60" height="106" rx="14" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+        <rect x="395" y="218" width="24" height="16" rx="4" fill="#475569"/>
+        <text x="407" y="282" text-anchor="middle" font-size="17" font-weight="900" fill="#FFFFFF">Б2</text>
+        <text x="407" y="302" text-anchor="middle" font-size="10" font-weight="800" fill="#FEF3C7">в работе</text>
+
+        <!-- 2 Full Swap Sets in Reserve -->
+        <rect x="30" y="366" width="242" height="132" rx="14" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" stroke-dasharray="8 5"/>
+        <text x="151" y="390" text-anchor="middle" font-size="12" font-weight="900" fill="#475569">СМЕНА №2 (ЗАПАС)</text>
+        <rect x="70" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="98" y="448" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б3</text>
+        <rect x="176" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="204" y="448" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б4</text>
+
+        <rect x="288" y="366" width="242" height="132" rx="14" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2" stroke-dasharray="8 5"/>
+        <text x="409" y="390" text-anchor="middle" font-size="12" font-weight="900" fill="#475569">СМЕНА №3 (ЗАПАС)</text>
+        <rect x="328" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="356" y="448" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б5</text>
+        <rect x="434" y="406" width="56" height="78" rx="12" fill="#94A3B8" stroke="#475569" stroke-width="2.5"/>
+        <text x="462" y="448" text-anchor="middle" font-size="16" font-weight="900" fill="#FFFFFF">Б6</text>
+      </svg>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span>На 1 пару баллонов</span><strong>~22–25 сек залпа</strong></div>
+      <div class="stat"><span>Всего с 2 заменами</span><strong>~70–75 сек залпа</strong></div>
+      <div class="stat"><span>Сила струи</span><strong>~75–85% (просадка)</strong></div>
+      <div class="stat"><span>Обмерзание</span><strong>Повышенное</strong></div>
+    </div>
+
+    <div class="pros-cons">
+      <div class="pro">✔ Всего 2 баллона в работе — минимум места за сценой</div>
+      <div class="pro">✔ Удобно менять парами: Б1+Б2 → Б3+Б4 → Б5+Б6</div>
+      <div class="pro">✔ Нужны только 2 обычных тройника (Т1, Т2)</div>
+      <div class="con">✖ При залпе длиннее 1,5–2 сек струя заметно слабеет</div>
+      <div class="con">✖ Нужно 2 раза перекрывать, стравливать и менять баллоны</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="f-item">
+    <strong>⚡ ЭЛЕКТРИКА (ОДИНАКОВА ВО ВСЕХ 3 ВАРИАНТАХ)</strong>
+    <span>220В → Синий вход Кнопки Крио на DJ-столе → Серый выход → К4 → К3 → К2 → К1 (последовательно).</span>
+  </div>
+  <div class="f-item">
+    <strong>🔒 ПРАВИЛО ЗАМЕНЫ БАЛЛОНОВ (50–70 БАР, −78 °C)</strong>
+    <span>1) Закрой вентили → 2) Сделай «холостой» выстрел кнопкой (страви газ!) → 3) Только потом откручивай в перчатках.</span>
+  </div>
+  <div class="f-item">
+    <strong>🎯 ЧТО ВЫБРАТЬ (МИНИМУМ ПЕРЕКЛЮЧЕНИЙ)</strong>
+    <span><strong>Вариант 2 (3+3)</strong> — 0 переключений за весь концерт! Если нет рамп — бери <strong>Вариант 1 (4+2)</strong> (только 1 замена, а не 2 как в Варианте 3).</span>
+  </div>
+</div>
+
+</body>
+</html>
