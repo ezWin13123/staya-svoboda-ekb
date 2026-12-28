@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Схемы подключения по линиям (Пошагово)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1920px;
+    height: 1280px;
+    background: #F8FAFC;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    color: #0F172A;
+    padding: 28px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #E2E8F0;
+    padding-bottom: 14px;
+  }
+  .header h1 { font-size: 32px; font-weight: 800; }
+  .header p { font-size: 16px; color: #475569; margin-top: 4px; font-weight: 500; }
+  .pcon-pill {
+    display: flex; gap: 20px; background: #FFFFFF;
+    border: 2px solid #CBD5E1; padding: 10px 20px; border-radius: 12px;
+    font-size: 16px; font-weight: 700; align-items: center;
+  }
+  .dot-b { width: 20px; height: 20px; border-radius: 50%; background: #2563EB; border: 3px solid #BFDBFE; display: inline-block; vertical-align: middle; margin-right: 6px;}
+  .dot-g { width: 20px; height: 20px; border-radius: 50%; background: #94A3B8; border: 3px solid #E2E8F0; display: inline-block; vertical-align: middle; margin-right: 6px;}
+
+  .card {
+    background: #FFFFFF;
+    border-radius: 18px;
+    border: 2.5px solid #CBD5E1;
+    padding: 18px 24px;
+    box-shadow: 0 4px 16px rgba(15,23,42,0.05);
+  }
+  .card-cryo { border-color: #C084FC; }
+  .card-spark { border-color: #60A5FA; }
+  .card-conf { border-color: #F87171; }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .card-title {
+    font-size: 22px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .step-num {
+    width: 34px; height: 34px; border-radius: 10px;
+    color: #fff; display: inline-flex; align-items: center; justify-content: center;
+    font-size: 18px; font-weight: 900;
+  }
+  .card-note {
+    font-size: 15px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 8px;
+  }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    gap: 18px;
+  }
+
+  .checklist {
+    background: #0F172A;
+    color: #F8FAFC;
+    border-radius: 16px;
+    padding: 18px 26px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .chk-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .chk-icon {
+    width: 32px; height: 32px; border-radius: 8px;
+    background: #22C55E; color: #052E16;
+    font-size: 18px; font-weight: 900;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .chk-text strong { display: block; font-size: 15px; color: #FFFFFF; margin-bottom: 2px; }
+  .chk-text span { font-size: 13px; color: #CBD5E1; line-height: 1.3; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>ПОШАГОВЫЕ СХЕМЫ ПОДКЛЮЧЕНИЯ КАЖДОЙ ЛИНИИ (КОММУТАЦИЯ)</h1>
+    <p>Собирай каждую линию отдельно по своей карточке — Крио и Конфетти идут через 2 кнопки на DJ-столе</p>
+  </div>
+  <div class="pcon-pill">
+    <span><span class="dot-b"></span>СИНИЙ = ВХОД (IN)</span>
+    <span style="color:#CBD5E1">|</span>
+    <span><span class="dot-g"></span>СЕРЫЙ = ВЫХОД (OUT)</span>
+    <span style="color:#CBD5E1">|</span>
+    <span>🔌 ВИЛКА = РОЗЕТКА 220В</span>
+  </div>
+</div>
+
+<!-- LINE 1: CRYO -->
+<div class="card card-cryo">
+  <div class="card-head">
+    <div class="card-title" style="color:#6B21A8;">
+      <span class="step-num" style="background:#9333EA;">1</span>
+      ЛИНИЯ КРИО-ПУШЕК (4 шт.) + КНОПКА №1 НА DJ-СТОЛЕ
+    </div>
+    <div class="card-note" style="background:#FAF5FF; color:#7E22CE; border:1.5px solid #D8B4FE;">
+      Цепь идёт СПРАВА НАЛЕВО — от Кнопки Крио в К4 → К3 → К2 → К1
+    </div>
+  </div>
+  <svg width="1800" height="365" viewBox="0 0 1800 365" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <marker id="arr-p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#9333EA"/>
+      </marker>
+    </defs>
+
+    <!-- Plug -> Button Blue IN -->
+    <path d="M 730 322 L 1060 322 L 1060 298" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 730 322 L 1060 322 L 1060 298" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+
+    <!-- Button Grey OUT -> K4 Blue IN (Right) -->
+    <path d="M 1060 212 L 1060 186 L 1660 186 L 1660 92 L 1595 92" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 1060 212 L 1060 186 L 1660 186 L 1660 92 L 1595 92" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+    <rect x="1205" y="168" width="335" height="34" rx="8" fill="#FAF5FF" stroke="#9333EA" stroke-width="2"/>
+    <text x="1372" y="190" text-anchor="middle" font-size="14" font-weight="800" fill="#7E22CE">Серый выход Кнопки → Синий вход К4</text>
+
+    <!-- K4 -> K3 -> K2 -> K1 -->
+    <path d="M 1425 92 L 1225 92" fill="none" stroke="#1E293B" stroke-width="7"/>
+    <path d="M 1425 92 L 1225 92" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+    <path d="M 1055 92 L 855 92" fill="none" stroke="#1E293B" stroke-width="7"/>
+    <path d="M 1055 92 L 855 92" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+    <path d="M 685 92 L 485 92" fill="none" stroke="#1E293B" stroke-width="7"/>
+    <path d="M 685 92 L 485 92" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-p)"/>
+
+    <!-- Plug 220V -->
+    <rect x="460" y="290" width="275" height="62" rx="14" fill="#FAF5FF" stroke="#9333EA" stroke-width="3"/>
+    <text x="597" y="317" text-anchor="middle" font-size="18" font-weight="900" fill="#6B21A8">🔌 ВИЛКА В РОЗЕТКУ 220В</text>
+    <text x="597" y="339" text-anchor="middle" font-size="13" font-weight="700" fill="#7E22CE">Питание линии Крио</text>
+
+    <!-- DJ Button Box -->
+    <rect x="945" y="216" width="230" height="76" rx="14" fill="#ECFCCB" stroke="#65A30D" stroke-width="4"/>
+    <text x="1060" y="250" text-anchor="middle" font-size="20" font-weight="900" fill="#3F6212">КНОПКА КРИО</text>
+    <text x="1060" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#4D7C0F">(№1 на DJ-столе)</text>
+    <circle cx="1060" cy="292" r="11" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <text x="1080" y="310" font-size="13" font-weight="800" fill="#1D4ED8">Синий ВХОД</text>
+    <circle cx="1060" cy="216" r="11" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <text x="1080" y="210" font-size="13" font-weight="800" fill="#475569">Серый ВЫХОД</text>
+
+    <!-- K1 -->
+    <rect x="315" y="32" width="165" height="120" rx="16" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+    <text x="397" y="80" text-anchor="middle" font-size="34" font-weight="900" fill="#6B21A8">К1</text>
+    <text x="397" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#7E22CE">Крио (левая)</text>
+    <text x="397" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#9333EA">КОНЕЦ ЦЕПИ</text>
+    <circle cx="480" cy="92" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <text x="495" y="75" font-size="13" font-weight="800" fill="#1D4ED8">Синий</text>
+    <text x="495" y="120" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+    <!-- K2 -->
+    <rect x="685" y="32" width="165" height="120" rx="16" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+    <text x="767" y="80" text-anchor="middle" font-size="34" font-weight="900" fill="#6B21A8">К2</text>
+    <text x="767" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#7E22CE">Крио (центр-Л)</text>
+    <text x="767" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#7E22CE">3-я в цепи</text>
+    <circle cx="685" cy="92" r="12" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <text x="670" y="75" text-anchor="end" font-size="13" font-weight="800" fill="#475569">Серый</text>
+    <text x="670" y="120" text-anchor="end" font-size="12" font-weight="700" fill="#475569">ВЫХ</text>
+    <circle cx="850" cy="92" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <text x="865" y="75" font-size="13" font-weight="800" fill="#1D4ED8">Синий</text>
+    <text x="865" y="120" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+    <!-- K3 -->
+    <rect x="1055" y="32" width="165" height="120" rx="16" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+    <text x="1137" y="80" text-anchor="middle" font-size="34" font-weight="900" fill="#6B21A8">К3</text>
+    <text x="1137" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#7E22CE">Крио (центр-П)</text>
+    <text x="1137" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#7E22CE">2-я в цепи</text>
+    <circle cx="1055" cy="92" r="12" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <text x="1040" y="75" text-anchor="end" font-size="13" font-weight="800" fill="#475569">Серый</text>
+    <text x="1040" y="120" text-anchor="end" font-size="12" font-weight="700" fill="#475569">ВЫХ</text>
+    <circle cx="1220" cy="92" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <text x="1235" y="75" font-size="13" font-weight="800" fill="#1D4ED8">Синий</text>
+    <text x="1235" y="120" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+    <!-- K4 -->
+    <rect x="1425" y="32" width="165" height="120" rx="16" fill="#F3E8FF" stroke="#9333EA" stroke-width="4"/>
+    <text x="1507" y="80" text-anchor="middle" font-size="34" font-weight="900" fill="#6B21A8">К4</text>
+    <text x="1507" y="106" text-anchor="middle" font-size="15" font-weight="700" fill="#7E22CE">Крио (правая)</text>
+    <text x="1507" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#9333EA">1-Я В ЦЕПИ</text>
+    <circle cx="1425" cy="92" r="12" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+    <text x="1410" y="75" text-anchor="end" font-size="13" font-weight="800" fill="#475569">Серый</text>
+    <text x="1410" y="120" text-anchor="end" font-size="12" font-weight="700" fill="#475569">ВЫХ</text>
+    <circle cx="1590" cy="92" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+    <text x="1605" y="75" font-size="13" font-weight="800" fill="#1D4ED8">Синий</text>
+    <text x="1605" y="120" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+    <!-- Left helper note -->
+    <rect x="20" y="220" width="380" height="126" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+    <text x="40" y="252" font-size="16" font-weight="800" fill="#0F172A">Порядок сборки Крио:</text>
+    <text x="40" y="278" font-size="14" font-weight="600" fill="#334155">1. Вилка 220В → Синий вход Кнопки Крио</text>
+    <text x="40" y="301" font-size="14" font-weight="600" fill="#334155">2. Серый выход Кнопки → Синий вход К4</text>
+    <text x="40" y="324" font-size="14" font-weight="600" fill="#334155">3. Последовательно: К4 → К3 → К2 → К1</text>
+  </svg>
+</div>
+
+<!-- LINE 2 & LINE 3 SIDE BY SIDE -->
+<div class="two-col">
+  <!-- LINE 2: SPARKULARS -->
+  <div class="card card-spark">
+    <div class="card-head">
+      <div class="card-title" style="color:#1E3A8A;">
+        <span class="step-num" style="background:#2563EB;">2</span>
+        СПАРКУЛЯРЫ (2 шт.) — СИНИЕ
+      </div>
+      <div class="card-note" style="background:#EFF6FF; color:#1D4ED8; border:1.5px solid #93C5FD;">
+        На полу (С1 → С2)
+      </div>
+    </div>
+    <svg width="780" height="335" viewBox="0 0 780 335" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr-b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
+        </marker>
+      </defs>
+      <path d="M 180 140 L 255 140" fill="none" stroke="#1E293B" stroke-width="7"/>
+      <path d="M 180 140 L 255 140" fill="none" stroke="#3B82F6" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#arr-b)"/>
+      <path d="M 415 140 L 585 140" fill="none" stroke="#1E293B" stroke-width="7"/>
+      <path d="M 415 140 L 585 140" fill="none" stroke="#3B82F6" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#arr-b)"/>
+
+      <!-- Plug -->
+      <rect x="10" y="102" width="170" height="76" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="3"/>
+      <text x="95" y="135" text-anchor="middle" font-size="15" font-weight="900" fill="#1E40AF">🔌 РОЗЕТКА 220В</text>
+      <text x="95" y="159" text-anchor="middle" font-size="13" font-weight="700" fill="#2563EB">Вилка питания</text>
+
+      <!-- S1 -->
+      <rect x="260" y="75" width="155" height="130" rx="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="4"/>
+      <text x="337" y="130" text-anchor="middle" font-size="36" font-weight="900" fill="#1E3A8A">С1</text>
+      <text x="337" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Спаркуляр (левый)</text>
+      <circle cx="260" cy="140" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+      <text x="245" y="120" text-anchor="end" font-size="12" font-weight="800" fill="#1D4ED8">Синий</text>
+      <text x="245" y="170" text-anchor="end" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+      <circle cx="415" cy="140" r="12" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+      <text x="430" y="120" font-size="12" font-weight="800" fill="#475569">Серый</text>
+      <text x="430" y="170" font-size="12" font-weight="700" fill="#475569">ВЫХ</text>
+
+      <!-- S2 -->
+      <rect x="590" y="75" width="155" height="130" rx="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="4"/>
+      <text x="667" y="130" text-anchor="middle" font-size="36" font-weight="900" fill="#1E3A8A">С2</text>
+      <text x="667" y="158" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Спаркуляр (правый)</text>
+      <circle cx="590" cy="140" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+      <text x="575" y="120" text-anchor="end" font-size="12" font-weight="800" fill="#1D4ED8">Синий</text>
+      <text x="575" y="170" text-anchor="end" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+      <rect x="10" y="255" width="760" height="60" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <text x="390" y="281" text-anchor="middle" font-size="15" font-weight="800" fill="#1E293B">Вилка 220В → Синий вход С1 → Серый выход С1 → Синий вход С2</text>
+      <text x="390" y="302" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Стоят на полу между передним краем сцены и забором.</text>
+    </svg>
+  </div>
+
+  <!-- LINE 3: CONFETTI + DJ BUTTON #2 -->
+  <div class="card card-conf">
+    <div class="card-head">
+      <div class="card-title" style="color:#991B1B;">
+        <span class="step-num" style="background:#DC2626;">3</span>
+        КОНФЕТТИ (2 шт.) + КНОПКА №2 НА DJ-СТОЛЕ
+      </div>
+      <div class="card-note" style="background:#FEF2F2; color:#B91C1C; border:1.5px solid #FCA5A5;">
+        СПРАВА НАЛЕВО: Кнопка → Ф2 → Ф1
+      </div>
+    </div>
+    <svg width="940" height="335" viewBox="0 0 940 335" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr-r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626"/>
+        </marker>
+      </defs>
+
+      <!-- Plug -> Button Blue IN -->
+      <path d="M 480 282 L 735 282 L 735 262" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 480 282 L 735 282 L 735 262" fill="none" stroke="#EF4444" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#arr-r)"/>
+
+      <!-- Button Grey OUT -> F2 Blue IN (Right) -->
+      <path d="M 735 182 L 735 158 L 910 158 L 910 82 L 855 82" fill="none" stroke="#1E293B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 735 182 L 735 158 L 910 158 L 910 82 L 855 82" fill="none" stroke="#EF4444" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#arr-r)"/>
+
+      <!-- F2 Grey OUT (left) -> F1 Blue IN (right) -->
+      <path d="M 685 82 L 220 82" fill="none" stroke="#1E293B" stroke-width="7"/>
+      <path d="M 685 82 L 220 82" fill="none" stroke="#EF4444" stroke-width="3" stroke-dasharray="10 6" marker-end="url(#arr-r)"/>
+      <rect x="315" y="42" width="275" height="28" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.5"/>
+      <text x="452" y="61" text-anchor="middle" font-size="13" font-weight="800" fill="#B91C1C">◀ Длинный кабель: Ф2 → Ф1</text>
+
+      <!-- F1 (Left - END) -->
+      <rect x="50" y="22" width="165" height="120" rx="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+      <text x="132" y="70" text-anchor="middle" font-size="34" font-weight="900" fill="#991B1B">Ф1</text>
+      <text x="132" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">Конфетти (левая)</text>
+      <text x="132" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">КОНЕЦ ЦЕПИ</text>
+      <circle cx="215" cy="82" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+      <text x="230" y="65" font-size="12" font-weight="800" fill="#1D4ED8">Синий</text>
+      <text x="230" y="110" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+      <!-- F2 (Right - FIRST) -->
+      <rect x="685" y="22" width="165" height="120" rx="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+      <text x="767" y="70" text-anchor="middle" font-size="34" font-weight="900" fill="#991B1B">Ф2</text>
+      <text x="767" y="96" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">Конфетти (правая)</text>
+      <text x="767" y="120" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">1-Я В ЦЕПИ</text>
+      <circle cx="685" cy="82" r="12" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+      <text x="670" y="65" text-anchor="end" font-size="12" font-weight="800" fill="#475569">Серый</text>
+      <text x="670" y="110" text-anchor="end" font-size="12" font-weight="700" fill="#475569">ВЫХ</text>
+      <circle cx="850" cy="82" r="12" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+      <text x="865" y="65" font-size="12" font-weight="800" fill="#1D4ED8">Синий</text>
+      <text x="865" y="110" font-size="12" font-weight="700" fill="#1D4ED8">ВХОД</text>
+
+      <!-- DJ Confetti Button -->
+      <rect x="615" y="186" width="240" height="72" rx="14" fill="#ECFCCB" stroke="#65A30D" stroke-width="4"/>
+      <text x="735" y="218" text-anchor="middle" font-size="19" font-weight="900" fill="#3F6212">КНОПКА КОНФЕТТИ</text>
+      <text x="735" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#4D7C0F">(№2 на DJ-столе)</text>
+      <circle cx="735" cy="258" r="11" fill="#2563EB" stroke="#fff" stroke-width="3"/>
+      <text x="754" y="276" font-size="12" font-weight="800" fill="#1D4ED8">Синий ВХОД</text>
+      <circle cx="735" cy="186" r="11" fill="#94A3B8" stroke="#fff" stroke-width="3"/>
+      <text x="754" y="180" font-size="12" font-weight="800" fill="#475569">Серый ВЫХ</text>
+
+      <!-- Plug 220V -->
+      <rect x="245" y="250" width="235" height="62" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="3"/>
+      <text x="362" y="277" text-anchor="middle" font-size="16" font-weight="900" fill="#991B1B">🔌 ВИЛКА В РОЗЕТКУ 220В</text>
+      <text x="362" y="299" text-anchor="middle" font-size="13" font-weight="700" fill="#DC2626">Питание линии Конфетти</text>
+
+      <!-- Left helper note -->
+      <rect x="10" y="186" width="220" height="126" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+      <text x="24" y="212" font-size="14" font-weight="800" fill="#0F172A">Сборка Конфетти:</text>
+      <text x="24" y="236" font-size="13" font-weight="600" fill="#334155">1. 220В → Синий Кнопки</text>
+      <text x="24" y="258" font-size="13" font-weight="600" fill="#334155">2. Серый Кнопки → Ф2</text>
+      <text x="24" y="280" font-size="13" font-weight="600" fill="#334155">3. Серый Ф2 → Синий Ф1</text>
+    </svg>
+  </div>
+</div>
+
+<!-- BOTTOM CHECKLIST -->
+<div class="checklist">
+  <div class="chk-item">
+    <div class="chk-icon">1</div>
+    <div class="chk-text">
+      <strong>Проверь разъёмы PowerCON</strong>
+      <span>Поверни разъём до щелчка! Синий — всегда ВХОД, Серый — всегда ВЫХОД.</span>
+    </div>
+  </div>
+  <div class="chk-item">
+    <div class="chk-icon">2</div>
+    <div class="chk-text">
+      <strong>2 кнопки на DJ-столе</strong>
+      <span>Левая кнопка — Крио (идёт в К4), правая кнопка — Конфетти (идёт в Ф2). Обе в 220В.</span>
+    </div>
+  </div>
+  <div class="chk-item">
+    <div class="chk-icon">3</div>
+    <div class="chk-text">
+      <strong>Направление цепей</strong>
+      <span>Крио (К4→К1) и Конфетти (Ф2→Ф1) идут СПРАВА НАЛЕВО. Спаркуляры (С1→С2) — СЛЕВА НАПРАВО.</span>
+    </div>
+  </div>
+  <div class="chk-item">
+    <div class="chk-icon">4</div>
+    <div class="chk-text">
+      <strong>Уложи провода безопасно</strong>
+      <span>Кабели от 2 кнопок DJ веди справа вдоль забора на сцену. Кабель Ф2→Ф1 — глубже по сцене.</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
